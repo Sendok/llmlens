@@ -1,0 +1,8 @@
+{
+  "name": "llmlens",
+  "version": "0.0.1",
+  "main": "src/index.ts",
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}

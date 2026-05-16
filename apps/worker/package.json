@@ -1,0 +1,6 @@
+{
+  "name": "worker",
+  "dependencies": {
+    "ioredis": "^5.0.0"
+  }
+}
